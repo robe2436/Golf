@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Golf Starter Site | Practice Lab</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEhMDQ38d4XiiGQCRgnuWXGhZZujU0lz5Xyg&s" alt="Golf flag icon" width="34" height="34" />
+    <span>Golf Starter</span>
+  </a>
+
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="basics.html">Basics</a>
+    <a href="equipment.html">Equipment</a>
+    <a href="etiquette.html">Rules & Etiquette</a>
+    <a class="active" href="practice.html">Practice Lab</a>
+    <a href="links.html">Courses & Links</a>
+  </nav>
+
+  <div class="header-actions">
+    <button id="themeBtn" class="btn" type="button">Toggle theme</button>
+  </div>
+</header>
+
+<main class="container">
+  <section class="card">
+    <h1>Practice Lab</h1>
+
+    <div class="grid">
+      <article class="card">
+        <h2>Score vs Par Calculator</h2>
+        <form id="scoreForm" class="form">
+          <label>
+            Hole par (3–5)
+            <input id="parInput" type="number" min="3" max="5" value="4" required />
+          </label>
+
+          <label>
+            Your strokes
+            <input id="strokesInput" type="number" min="1" max="20" value="5" required />
+          </label>
+
+          <button class="btn primary" type="submit">Calculate</button>
+          <button class="btn" type="button" id="resetScoreBtn">Reset</button>
+        </form>
+
+        <p id="scoreResult" class="result" aria-live="polite">Result will appear here.</p>
+      </article>
+
+      <article class="card">
+        <h2>Tip Generator</h2>
+        <form id="tipForm" class="form">
+          <label>
+            Choose a focus
+            <select id="focusSelect">
+              <option value="driving">Driving</option>
+              <option value="irons">Irons</option>
+              <option value="chipping">Chipping</option>
+              <option value="putting">Putting</option>
+            </select>
+          </label>
+
+          <button class="btn primary" type="submit">Get a tip</button>
+        </form>
+
+        <p id="tipOutput" class="result" aria-live="polite">Pick a focus and generate a tip.</p>
+
+        <hr class="sep" />
+
+        <h3>Accent color</h3>
+        <form id="accentForm" class="form">
+          <label>
+            Pick a color
+            <input id="accentPicker" type="color" value="#1f7a3a" />
+          </label>
+          <button class="btn" type="submit">Apply accent</button>
+        </form>
+        <p class="small">This changes the site accent color.</p>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>Golf Starter • Practice Lab</p>
+</footer>
+</body>
+</html>
